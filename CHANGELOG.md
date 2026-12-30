@@ -28,6 +28,3 @@
 
 - 参考 [garrytan/gstack](https://github.com/garrytan/gstack) 的开源 README 写法重写项目说明：一眼看懂它做什么、怎么开始、三件事先做、一次完整改写经历什么、已知限制与隐私说明。
 - 补充 `CONTRIBUTING.md`、`CHANGELOG.md`、`.gitignore`、`.gitattributes`、`requirements.txt` 与 Issue 模板。
-
-[Unreleased]: https://github.com/xuebingbing1111/thesis-rewrite-suite/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/xuebingbing1111/thesis-rewrite-suite/releases/tag/v1.0.0

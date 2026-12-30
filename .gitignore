@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 环境与密钥
+.env
+.env.*
+
+# 个人论文与改写产物（避免误提交未发表内容）
+*.docx
+*.doc
+*.docm
+*.pdf
+*.backup-*
+全文.md
+改写稿.md
+段落索引.json
+aigc_baseline.json
+aigc_after.json
+citation_baseline.json
+citation_after.json
+~$*.docx
+
+# 运行输出
+output/
+*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

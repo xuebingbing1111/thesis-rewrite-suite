@@ -1,0 +1,28 @@
+name: 功能建议
+description: 建议新的检查维度、改写策略或使用场景
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你希望解决什么问题？是什么学科 / 类型的论文？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你的建议
+      description: 希望增加什么能力、脚本参数或文档说明？
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: 边界确认
+      options:
+        - label: 该建议仍以“本人真实研究产出 + 规范学术修改”为前提，不涉及把他人成果洗成原创或绕过检测。
+          required: true
+        - label: 该建议不需要上传论文或调用外部检测接口（保持本地运行）。
+          required: true

@@ -1,0 +1,37 @@
+name: Bug 报告
+description: 报告脚本报错、误判或回写异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请不要粘贴未发表的论文全文或任何个人身份信息，请使用脱敏后的最小复现样例。
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: 发生了什么
+      description: 请描述你运行的脚本、命令，以及期望结果和实际结果。
+      placeholder: |
+        运行的命令：python scripts/...
+        期望：...
+        实际：...
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 最小复现样例
+      description: 提供脱敏后的输入片段或合成样例（可参考 examples/）。
+      render: text
+  - type: input
+    id: python
+    attributes:
+      label: Python 版本与操作系统
+      placeholder: 例如 Windows 11 / Python 3.12 / python-docx 1.2.0
+  - type: textarea
+    id: output
+    attributes:
+      label: 终端输出
+      description: 可粘贴报错信息或报告输出（请先脱敏）。
+      render: text
